@@ -1,0 +1,13 @@
+{
+  "$schema": "https://glama.ai/mcp/schemas/server.json",
+  "maintainers": [
+    "flyfoxCI"
+  ],
+  "name": "RisingNiches",
+  "description": "Read-only MCP server to search 173,886 apps, 1,708 profitable niches, and 15.5M+ store reviews.",
+  "homepage": "https://risingniches.com/w/",
+  "documentation": "https://risingniches.com/connect",
+  "discoveryUrl": "https://risingniches.com/.well-known/mcp.json",
+  "transport": "streamable-http",
+  "endpoint": "https://risingniches.com/mcp/{token}"
+}

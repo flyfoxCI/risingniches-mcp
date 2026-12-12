@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "risingniches": {
+      "type": "http",
+      "url": "https://risingniches.com/mcp/${RISINGNICHES_MCP_TOKEN}"
+    }
+  }
+}

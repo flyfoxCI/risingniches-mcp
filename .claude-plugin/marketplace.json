@@ -1,0 +1,14 @@
+{
+  "name": "risingniches",
+  "description": "RisingNiches Market Intelligence: Claude Code plugin (skill + remote MCP for 173,886 apps and 1,708 validated niches)",
+  "owner": {
+    "name": "RisingNiches"
+  },
+  "plugins": [
+    {
+      "name": "risingniches",
+      "source": "./",
+      "description": "Search 173,886 software products, 1,708 revenue-verified niches, and 15.5M+ store reviews via remote MCP."
+    }
+  ]
+}

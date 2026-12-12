@@ -1,0 +1,36 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.flyfoxCI/risingniches-mcp",
+  "title": "RisingNiches Market Intelligence",
+  "description": "Read-only MCP server to search 173,886 apps, 1,708 profitable niches, and 15.5M+ store reviews.",
+  "version": "0.3.0",
+  "websiteUrl": "https://risingniches.com/w/",
+  "icons": [
+    {
+      "src": "https://risingniches.com/assets/brand/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    },
+    {
+      "src": "https://risingniches.com/assets/brand/favicon.svg",
+      "mimeType": "image/svg+xml"
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://risingniches.com/mcp/{token}",
+      "variables": {
+        "token": {
+          "description": "Personal RisingNiches MCP token issued at https://risingniches.com/connect",
+          "isRequired": true,
+          "isSecret": true
+        }
+      }
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/flyfoxCI/risingniches-mcp",
+    "source": "github"
+  }
+}

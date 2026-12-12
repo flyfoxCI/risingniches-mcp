@@ -1,0 +1,18 @@
+{
+  "name": "risingniches",
+  "version": "0.3.0",
+  "description": "Search 173,886 apps, 1,708 revenue-verified software niches, and 15.5M+ store reviews via remote MCP.",
+  "author": {
+    "name": "RisingNiches",
+    "email": "supply@risingniches.com",
+    "url": "https://risingniches.com/w/"
+  },
+  "homepage": "https://risingniches.com/w/",
+  "documentation": "https://risingniches.com/connect",
+  "mcpServers": {
+    "risingniches": {
+      "type": "http",
+      "url": "https://risingniches.com/mcp/${RISINGNICHES_MCP_TOKEN}"
+    }
+  }
+}

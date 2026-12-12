@@ -1,0 +1,11 @@
+{
+  "name": "risingniches",
+  "version": "0.3.0",
+  "description": "Query RisingNiches for profitable app ideas, 1,708 validated software niches, and 15.5M+ store reviews.",
+  "homepage": "https://risingniches.com/w/",
+  "mcpServers": {
+    "risingniches": {
+      "httpUrl": "https://risingniches.com/mcp/${RISINGNICHES_MCP_TOKEN}"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "name": "risingniches",
+  "displayName": "RisingNiches Market Intelligence",
+  "version": "0.3.0",
+  "description": "Search 173,886 software products, 1,708 revenue-verified niches, and 15.5M+ store reviews from Cursor.",
+  "author": {
+    "name": "RisingNiches",
+    "url": "https://risingniches.com/w/"
+  },
+  "homepage": "https://risingniches.com/w/",
+  "icon": "https://risingniches.com/assets/brand/icon-512.png",
+  "mcpServers": {
+    "risingniches": {
+      "type": "http",
+      "url": "https://risingniches.com/mcp/${RISINGNICHES_MCP_TOKEN}"
+    }
+  }
+}
